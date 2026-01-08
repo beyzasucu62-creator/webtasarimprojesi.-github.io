@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Erzurum Tanıtım | Beyza</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://upload.wikimedia.org/wikipedia/commons/4/4f/Erzurum_Panorama.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+        .section-title {
+            color: #0d6efd;
+            margin-bottom: 30px;
+        }
+        footer {
+            background-color: #0d6efd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Erzurum</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#anasayfa">Anasayfa</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tarih">Tarih</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gezilecek">Gezilecek Yerler</a></li>
+                <li class="nav-item"><a class="nav-link" href="#lezzet">Yöresel Lezzetler</a></li>
+                <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="anasayfa">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Erzurum</h1>
+        <p class="lead">Doğu Anadolu'nun tarih, kültür ve kış turizmi başkenti</p>
+    </div>
+</section>
+
+<!-- TARİH -->
+<section class="container my-5" id="tarih">
+    <h2 class="section-title">Erzurum'un Tarihi</h2>
+    <p>
+        Erzurum, Anadolu'nun en eski yerleşim yerlerinden biridir. Tarihi Urartulara kadar uzanan
+        şehir; Bizans, Selçuklu ve Osmanlı dönemlerinde önemli bir merkez olmuştur.
+    </p>
+    <p>
+        1919 yılında Mustafa Kemal Atatürk liderliğinde gerçekleştirilen Erzurum Kongresi,
+        Milli Mücadele'nin en önemli adımlarından biri olmuş ve Cumhuriyet'in temelleri burada atılmıştır.
+    </p>
+</section>
+
+<!-- GEZİLECEK YERLER -->
+<section class="container my-5" id="gezilecek">
+    <h2 class="section-title">Gezilecek Yerler</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Çifte Minareli Medrese</h5>
+                    <p class="card-text">Selçuklu döneminin simgesi olan tarihi yapı.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Palandöken</h5>
+                    <p class="card-text">Türkiye'nin en önemli kayak merkezlerinden biri.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Erzurum Kalesi</h5>
+                    <p class="card-text">Şehri yukarıdan görebileceğiniz tarihi kale.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LEZZETLER -->
+<section class="container my-5" id="lezzet">
+    <h2 class="section-title">Yöresel Lezzetler</h2>
+    <ul class="list-group">
+        <li class="list-group-item">🥩 Cağ Kebabı</li>
+        <li class="list-group-item">🍯 Kadayıf Dolması</li>
+        <li class="list-group-item">🥣 Ayran Aşı Çorbası</li>
+        <li class="list-group-item">🧈 Su Böreği</li>
+    </ul>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="container my-5" id="iletisim">
+    <h2 class="section-title">İletişim</h2>
+    <p><strong>Hazırlayan:</strong> Beyza</p>
+    <p><strong>E-posta:</strong> beyza@erzurumtanitim.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Erzurum Tanıtım Sitesi | Beyza</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
